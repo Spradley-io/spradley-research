@@ -59,11 +59,34 @@ Paste one link. Nothing to download.
 
 3. Press **Connect** and sign in with your Spradley account.
 
-That is it. Open a chat and say *"make an interview for Acme"*.
+That is it. Open a chat and say *"open my Spradley studies"*. The app opens beside the chat.
+To keep it one click away, open [Artifacts](https://claude.ai/artifacts) and pin **Spradley studies**.
 
 **On a Claude Team plan?** An owner adds the link once in
 [organization connectors](https://claude.ai/admin-settings/connectors). After that, everyone
 only does step 3.
+
+<details>
+<summary>ChatGPT</summary>
+
+1. Open **[Plugins](https://chatgpt.com/plugins)**, then **+ → Add custom MCP server**.
+2. Name it Spradley, paste `https://lab.spradley.io/api/mcp/research`, choose **OAuth**, and press **Create as a plugin**.
+3. Sign in with your Spradley account. In a new chat, type **@Spradley**.
+
+</details>
+
+<details>
+<summary>Microsoft 365 Copilot (your Microsoft admin does this once)</summary>
+
+Copilot takes no link, so one person makes the agent and everyone else just opens it.
+
+1. In VS Code, install [Microsoft 365 Agents Toolkit](https://aka.ms/M365AgentsToolkit) and sign in to Microsoft 365.
+2. **Create a New Agent/App → Declarative Agent → Add an Action → Start with an MCP Server**.
+3. Paste `https://lab.spradley.io/api/mcp/research`, choose **OAuth (with dynamic registration)**, and name it Spradley.
+4. Under **Lifecycle**, press **Provision**. Try it in [Copilot](https://m365.cloud.microsoft/chat), under Agents.
+5. Press **Publish**, then approve it in the Microsoft 365 admin center for the whole team.
+
+</details>
 
 <details>
 <summary>Claude Code</summary>
@@ -81,7 +104,7 @@ Then run `/mcp` in a session and sign in to `spradley-studies`.
 
 - **Claude cannot send anything.** It builds and tests. A person sends the study from the
   Spradley dashboard.
-- **You always see the interview word for word** before you sign off, never a summary.
+- **You always see the interview word for word** before you sign off, in the app or in the chat.
 - **Simulated people are never findings.** They show whether the interview works, not what
   real people think.
 - **Only the Spradley team can use it.** Anyone can read this page, but the tools check
