@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "spradley-studies": { "type": "http", "url": "https://lab.spradley.io/api/mcp/research" }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "spradley",
+  "description": "Claude plugins from Spradley.",
+  "owner": { "name": "Spradley" },
+  "plugins": [
+    {
+      "name": "spradley-research",
+      "source": "./",
+      "description": "Build Spradley research interviews and test them with simulated people. For the Spradley team."
+    }
+  ]
+}
