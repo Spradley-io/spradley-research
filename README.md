@@ -14,8 +14,8 @@
   get the interview, and test it on simulated people before anyone real sees it.
   <br>
   <a href="https://spradley.io">spradley.io</a> ·
-  <a href="skills/spradley-research/SKILL.md">Read the skill</a> ·
-  <a href="https://github.com/Spradley-io/spradley-research/releases/latest/download/spradley-research-skill.zip">Download</a>
+  <a href="#install">Install</a> ·
+  <a href="skills/spradley-research/SKILL.md">Read the skill</a>
 </p>
 
 ---
@@ -48,17 +48,25 @@ guardrails and worked examples inside.
 
 ## Install
 
-Two pieces: the skill, and the connection to Spradley. If the connection is missing, the
-skill walks you through it. You need a Spradley team account to sign in.
+Paste one link. Nothing to download.
 
-**Claude and Claude Desktop:**
+1. Open **[Claude connectors](https://claude.ai/customize/connectors)**, then **+ Add → Add custom connector**.
+2. Paste this link, then **Continue → Add**:
 
-1. Go to **Customize → Connectors**, add a custom connector, paste
-   `https://lab.spradley.io/api/mcp/research` and sign in.
-2. [Download the skill](https://github.com/Spradley-io/spradley-research/releases/latest/download/spradley-research-skill.zip),
-   then go to **Customize → Skills → + → Create skill → Upload a skill**.
+   ```
+   https://lab.spradley.io/api/mcp/research
+   ```
 
-**Claude Code:** one install gives you both.
+3. Press **Connect** and sign in with your Spradley account.
+
+That is it. Open a chat and say *"make an interview for Acme"*.
+
+**On a Claude Team plan?** An owner adds the link once in
+[organization connectors](https://claude.ai/admin-settings/connectors). After that, everyone
+only does step 3.
+
+<details>
+<summary>Claude Code</summary>
 
 ```bash
 claude plugin marketplace add Spradley-io/spradley-research
@@ -66,6 +74,8 @@ claude plugin install spradley-research@spradley
 ```
 
 Then run `/mcp` in a session and sign in to `spradley-studies`.
+
+</details>
 
 ## Guardrails baked into the skill
 
